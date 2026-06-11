@@ -1,0 +1,28 @@
+# 生成物（build_dataset.py で raw/ から再生成できる）
+texts/
+
+# 可視化の出力
+figures/
+
+# 提出物・課題資料（リポジトリには含めない）
+回答/
+*.pdf
+
+# ダウンロード時の元フォルダ（raw/ に整理済みのため追跡しない。先頭/でルート直下のみ）
+/下村千秋/
+/堺 利彦/
+/内田 魯庵/
+
+# エディタ・ツール
+.claude/
+.history/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
